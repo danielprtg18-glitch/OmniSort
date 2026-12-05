@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnisort"
+version = "0.1.0"
+description = "Group files by type across Windows, macOS and Linux, with per-OS ownership and a reversible journal."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "danielprtg18-glitch" }]
+keywords = ["file-organizer", "cross-platform", "windows", "macos", "linux", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+omnisort = "omnisort.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/danielprtg18-glitch/OmniSort"
+Issues = "https://github.com/danielprtg18-glitch/OmniSort/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["omnisort"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

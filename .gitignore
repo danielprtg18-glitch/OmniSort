@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# OmniSort runtime output
+OmniSort-Organized/
+.omnisort/
+
+# Local scratch
+*.json.tmp
+plan.json
+plan.csv
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
