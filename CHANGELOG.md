@@ -30,4 +30,4 @@ First release.
   extension, with ZIP containers such as `.docx` and `.key` excluded by design.
 - Test suite of 75 tests and a CI matrix on Windows, macOS and Ubuntu.
 
-[0.1.0]: https://github.com/danielprtg18-glitch/OmniSort/releases/tag/v0.1.0
+[0.1.0]: https://github.com/danielprtg18-glitch/OmniSort/releases
