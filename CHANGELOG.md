@@ -9,8 +9,8 @@ First release.
 
 ### Added
 
-- Cross-OS file-type catalog: 532 extensions, 26 kinds, 29 extension-less name
-  rules and 15 directory-bundle rules, spanning Windows, macOS and Linux.
+- Cross-OS file-type catalog: 532 extensions, 26 kinds, 29 exact-name rules and
+  15 directory-bundle rules, spanning Windows, macOS and Linux formats.
 - Two independent axes per file: what it is (`kind`) and which OS owns the
   format (`Windows`, `macOS`, `Linux`, `Cross-platform`, `Unknown`).
 - Six grouping strategies behind `--by`: `kind`, `os`, `kind-os`, `ext`, `date`
@@ -19,7 +19,7 @@ First release.
   `report` and `catalog` commands.
 - JSON and CSV plan export via `--json` and `--csv`.
 - Collision handling that never overwrites: duplicate destination names receive
-  `.2`, `.3` before the extension.
+  `.2`, `.3` prefixes before the extension.
 - Undo journal written before the first move, with an append-only applied log so
   an interrupted batch can still be reversed.
 - Per-OS guard list refusing system folders and volume roots, plus skipped
